@@ -1,4 +1,4 @@
-PY ?= python
+PY ?= python3
 MANAGE := $(PY) manage.py
 
 .PHONY: run migrate makemigrations superuser schema-json schema-yaml test
